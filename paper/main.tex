@@ -1,0 +1,365 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.05cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url,tikz}
+\newtheorem{theorem}{Theorem}\newtheorem{corollary}[theorem]{Corollary}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\eps}{\epsilon}\newcommand{\half}{\tfrac12}\newcommand{\ka}{\kappa}\newcommand{\La}{\Lambda}\newcommand{\om}{\omega}
+\newcommand{\dd}{\partial}\newcommand{\cl}{{\rm cl}}\newcommand{\lP}{\ell_{\rm P}}\newcommand{\sU}{\mathsf U}\newcommand{\sC}{\mathsf C}
+\newcommand{\cG}{\mathcal G}\newcommand{\cM}{\mathcal M}\newcommand{\rb}{\bar r}\newcommand{\vs}{\varsigma}\newcommand{\vr}{\varrho}
+\newcommand{\sig}{\sigma}\newcommand{\tht}{\vartheta}\newcommand{\Rs}{R_{\rm sl}}
+\emergencystretch=2.5em\linespread{0.98}
+\title{\vspace{-14mm}The slow drift of the inner horizon\\ of a charged black hole in semiclassical gravity}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 31 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+How far, and how fast, do quantum fields move the inner horizon of a charged black hole? In the spherical model with $N$ massless fields without back-scattering we prove, for data close to a static or slowly changing hole, that the area radius $r$ of the inner apparent horizon drifts slowly: $r^2$ changes at a bounded rate of order $\eps/r_-$, $\eps=\hbar N/12\pi$, for times up to a constant times $r_-^3/\eps$. An outward motion that is exponential in time was derived earlier by Barcel\'o, Boyanov, Carballo-Rubio and Garay, under the stated assumption that the classical stress tensor in Eddington coordinates does not change. We show that for an electric field it does change, and that the growing term then cancels. What grows exponentially is the label of the light ray that is just leaving the trapped region. This gives a reason for a numerical result of Boyanov, Hilditch and Semi\~ao. A computation of ours for a collapsing shell confirms the predicted rates in two successive phases; that a collapse leads to the data assumed in the proof is only tested in this way. In the same model we treat static holes in the thermal state: $r$ has a minimum close to the old inner horizon, and soon after it (for $\La=0$ within $0.33\sqrt N$ Planck times) the solution ends at a null singularity with $r=\infty$. Then we consider a massive scalar field in four dimensions with $\La>0$. If the metric stays close to a static hole, the energy flux at the inner horizon is that of the static hole down to a distance $|V|$ of order $\hbar\ln^3(1/\hbar)$. So without classical flux the back-reaction changes $r^2$ by a fixed number of Planck areas for each factor $e$ in $|V|$, in total by some tens for a sample hole, while the tidal force grows almost to the Planck scale. A decaying classical flux $e^{-2gv}$ is overtaken by the quantum flux within this range if $g>\ka_-/2$; for smaller $g$ the two numbers become equal only outside it. Existence of solutions in four dimensions is assumed, and nothing is said about shorter distances or about rotation.
+\end{abstract}
+
+\section{Introduction}
+\subsection{The question}
+The interior of a charged black hole contains a trapped region: both families of radial light rays converge. It ends at the inner horizon. For a hole that is formed by collapse one distinguishes the inner \emph{apparent} horizon, the spheres at which outgoing light rays stop converging, and the Cauchy horizon $V=0$, which is reached only at infinite advanced time $v$. Quantum fields send an energy flux through both. On a fixed hole the flux along the Cauchy horizon is $\langle T_{VV}\rangle\sim C/V^2$ \cite{HWZ,HK}. The sign of $C$ decides whether the area radius shrinks or grows along light rays there \cite{ZLO,McM}.
+
+This paper is about the size and the rate of the back-reaction. In the literature one finds two pictures. In \cite{BBCG1} the inner apparent horizon of a static hole, with surface gravity $\ka$ there, moves outwards like $e^{\gamma v}$ with $\gamma=2\ka+1/r_-$, and the time after which it would reach the outer horizon is of the order $\gamma^{-1}\ln(M/\lP)$, a small fraction of a second for a hole of stellar mass. \cite{BBCG2} treats holes with classical mass inflation in the same way. The authors call this an initial tendency and an extrapolation. In the numerical solution of \cite{BHS} for charged holes with $r_+\le4\sqrt\eps$, $\eps=\hbar N/12\pi$, ``an exponential instability of the inner apparent horizon does not seem to manifest''. We give a reason, and we give the rate for large holes.
+
+\subsection{Results}
+Units are $G=c=1$, $\hbar=\lP^2$. $r$ is the area radius, $r_-<r_+$ are the radii of the static hole and $\ka_\pm>0$ its surface gravities.
+
+\smallskip\noindent\textbf{1. Slow drift in the $s$-wave model (Theorem~\ref{T1}, Corollary~\ref{C2}).} The model consists of the spherical Einstein--Maxwell equations and the stress tensor of $N$ massless fields without back-scattering (Polyakov approximation), solved together. Near the inner horizon every solution is, up to explicit errors, a function of $u$ plus a function of $v$, for times up to $c\,r_-^3/\eps$, where $\eps=\hbar N/12\pi$. The inner apparent horizon follows the inner horizon of the slowly evaporating hole. For $\La=0$ and the fluxes that one expects long after a collapse, its area radius $r_a$ satisfies
+\begin{equation}\label{introdrift}
+r_a^2(v_2)-r_a^2(v_1)\ =\ \frac\eps2\int_{v_1}^{v_2}\frac{\ka_+^2}{\ka_-}\,dv\,(1+o(1)),
+\end{equation}
+if $v_2-v_1$ is at least a small fixed fraction of $r_-^3/\eps$ and $\eps\to0$. Here $\ka_\pm$ belong to the static hole with the mass at the time $v$.
+
+\smallskip\noindent\textbf{2. The reason for the exponential law (Section~\ref{sec:exp}).} It comes from a term $\gamma\,\delta m$ in the equation for the mass function, and this term is there if the Eddington--Finkelstein component $T_{vv}$ of the \emph{classical} matter at the horizon is held fixed when the metric changes. For an electric field $T_{vv}$ changes with the metric, and the term cancels exactly. Then the drift is linear in $v$. Just after the collapse its rate is $\frac\eps2\ka_-$. This is the linear tendency found in \cite{BBCG1}, with the same constant. After a time of the order $\ka_-^{-1}\ln(r_-^2/\eps)$ it falls to that of \eqref{introdrift}. A program that integrates the full equations confirms both rates to better than one per cent (Figure~\ref{fig}).
+
+\smallskip\noindent\textbf{3. Static holes in the same model (Theorem~\ref{T4}).} For every Reissner--Nordstr\"om (RN), RN--de Sitter or RN--anti-de Sitter hole with $r_-<r_+$ and a state that is regular and thermal at the event horizon, $r$ has exactly one minimum in the interior, close to $r_-$. Then it grows, and the solution ends at finite proper time and finite affine distance at a pair of null surfaces with $r=\infty$ and infinite curvature. For RN the proper time from the smallest sphere to the end is $[\eps\,x(1+x)(1+x^2)]^{1/2}(1+o(1))$ with $x=r_-/r_+$, so less than $2\sqrt\eps=0.33\sqrt N\,\lP$, whatever the mass. The mechanism is known from static solutions \emph{outside} the hole (Section~\ref{sec:earlier}); what we add is the place, the state, the proof and the constants.
+
+\smallskip\noindent\textbf{4. Four dimensions (Theorem~\ref{T5}, Corollary~\ref{C6}).} Let a massive free scalar field, $\La>0$ and a spherically symmetric metric be given that stays close to a static hole. In \cite{BR} we proved that the flux at the inner horizon is that of the static hole, for metrics that are $C^1$ up to $V=0$. The back-reaction itself is not of this kind; it is logarithmic. Here we admit such terms, of size $\hbar\ln^2(1/\hbar)$. The flux keeps its value for $|V|\ge C\hbar\ln^3(1/\hbar)$. So, without classical flux and in addition to the classical motion (the affine extrapolation in \eqref{area}),
+\begin{equation}\label{introa}
+r^2\ \text{ changes by }\ -a\,\hbar\ \text{ for each factor $e$ in }|V|,\qquad a=\frac{8\pi K r_-^2}{\ka_-^2},
+\end{equation}
+where $K$ is the flux $T_{vv}$ of the Unruh state for $\hbar=1$. $a$ is a pure number that depends only on the shape of the hole and on the field. For a sample hole of ten solar masses $r^2$ changes by about fifty $\lP^2$ on the whole way, while the tidal force on a falling body grows up to logarithms to the Planck scale.
+
+\smallskip\noindent\textbf{5. Against a classical tail (Proposition~\ref{P7}).} A classical flux $e^{-2gv}$ of order one is overtaken by the quantum flux within the range of result 4 if $g>\ka_-/2$. For smaller $g$ a comparison of the two numbers puts the change outside this range. The number $\half$ belongs to this range. With other measures of ``Planckian'' it becomes $\frac13$ or $\frac14$ (Section~\ref{sec:tail}).
+
+\subsection{What is not shown}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item In four dimensions the results have the form ``if a solution stays close to a static hole, then''. We do not prove that solutions exist.
+\item Nothing is said about distances $|V|\ll\hbar$ (Section~\ref{sec:range}). There other terms of the equation are no longer under control, and the results on the model are statements on the model.
+\item The model leaves out back-scattering and all partial waves except the spherical ones, and it has no trace anomaly of four dimensions. A large number $N$ of fields does not repair this.
+\item In the model we start inside the hole, from data close to a static or slowly changing hole. That a collapse leads to such data is only tested numerically. The meeting of the two apparent horizons is not covered, because $\ka_-\to0$ there. Rotating holes are not treated.
+\item We do not say what takes the place of the inner horizon in nature.
+\end{itemize}
+
+\subsection{Earlier work}\label{sec:earlier}
+\emph{Apparent horizon.} \cite{BBCG1} computes the Polyakov stress tensor for a hole formed by a shell and the first response of the metric, \cite{BBCG2} includes classical mass inflation; \cite{ABBG} uses the resulting time scale. \cite{BHS} solves the coupled equations with a Maxwell field numerically. It finds that both horizons move, an anti-trapped region behind the inner one, and a life time of the trapped region between the square and the cube of its size, for holes with $r_+\le4\sqrt\eps$. \cite{BFK} treats a regular hole in two dimensions. \cite{ALS} explains the anti-trapped region with fluxes on a fixed background and expects life times shorter than Hawking's. Diba and Lowe \cite{DL} found for nearly extremal holes no instability of the inner apparent horizon. For the stress tensor on fixed or prescribed interiors see \cite{CDLV,ANL}.
+
+\emph{Cauchy horizon.} The question whether quantum effects lead to a stronger singularity or to a regular space-time is old \cite{BP,ABIM,ABC,MP}. For fluxes held fixed the solution $\dd_ur^2$, $\dd_vr^2=$ const near the inner horizon is an approximation of Ori and Zilberman (unpublished), printed and tested numerically by Arad \cite{Ar} for an evaporating hole with positive fluxes. Theorem~\ref{T1} proves it with error bounds and includes the Polyakov stress tensor self-consistently. McMaken \cite{McM} gives the order of the back-reaction for Kerr holes. The models of \cite{FKT} contain charged pair creation, which is another mechanism.
+
+\emph{Static solutions.} Fabbri et al.\ \cite{FFNOS} found for the Schwarzschild metric in the Boulware state that a minimum of $r$ takes the place of the horizon, with a singularity behind it. See also \cite{HM}. Arrechea, Barcel\'o, Carballo-Rubio and Garay \cite{ABCG} describe all static solutions for RN in this state, with a null singularity at $r=\infty$ and finite affine distance. They announce a study of the region near the inner horizon in the Hartle--Hawking state. We did not find it in print. For self-consistent charged holes in the $s$-wave model see also \cite{Tr,ST}. In four dimensions, for free fields in a regular stationary state, an asymptotically flat static hole with $\ka_+>0$ does not solve the semiclassical equation \cite{WS}. This is no contradiction: the proof uses large distances, and Theorem~\ref{T4} concerns the interior.
+
+\section{The model}\label{sec:model}
+Let $ds^2=-\Omega^2du\,dv+r^2d\sig^2_{S^2}$, where $u$ and $v$ increase towards the future, $\sig=\ln\Omega^2$, $R=r^2$, $U(R)=1-Q^2/R-\La R$. $Q$ is constant, as there are no charged fields. The stress tensor besides that of the electric field has no tangential pressure. For $\eps\ge0$ the equations are
+\begin{align}
+R_{uv}&=-\half e^{\sig}U(R)-\eps\,\sig_{uv},\label{E1}\\
+\sig_{uv}&=\frac1{R-\eps}\Bigl[\frac{R_uR_v}{2R}+\half e^{\sig}\Bigl(1-\frac{2Q^2}R\Bigr)\Bigr],\label{E2}\\
+R_{vv}-R_v\sig_v-\frac{R_v^2}{2R}&=-k_v,\qquad k_v:=8\pi R\,T_{vv}=a(v)+\eps\bigl(\sig_{vv}-\half\sig_v^2\bigr),\label{E3}\\
+R_{uu}-R_u\sig_u-\frac{R_u^2}{2R}&=-k_u,\qquad k_u:=8\pi R\,T_{uu}=b(u)+\eps\bigl(\sig_{uu}-\half\sig_u^2\bigr).\label{E4}
+\end{align}
+For $\eps=\hbar N/12\pi$ this is the stress tensor of $N$ massless fields in two dimensions, divided by $4\pi r^2$. $a(v)$ and $b(u)$ contain the state and possibly classical null dust. For $\eps=0$ one has two arbitrary conserved fluxes. The left side of \eqref{E3} plus $k_v$ has the $u$-derivative zero by \eqref{E1}, \eqref{E2}. So \eqref{E3} has to be required on one slice only, and in the same way \eqref{E4}.
+
+\emph{Static hole, $\eps=0$.} $\Omega^2=-f$ in the interior, $f=1-2M/r+Q^2/r^2-\La r^2/3$, $s=(u+v)/2$, $dr/ds=f$. Near $r_-$ one has $\sig_u=\sig_v=\half f'(r)\to-\ka_-$ and $U(r_-^2)=-2\ka_-r_-$.
+
+\emph{States.} At a static inner horizon $k_v=a-\frac\eps2\ka_-^2$ and $k_u=b-\frac\eps2\ka_-^2$; these values are known \cite[Section~3]{HWZ}, \cite{Ea}. Radiation that comes from a horizon at rest with surface gravity $\ka$, in a state that is regular there, contributes $\frac\eps2\ka^2$ to $a$ or $b$. So long after a collapse with $\La=0$
+\begin{equation}\label{unruh}
+k_v=-\frac\eps2\ka_-^2,\qquad k_u=-\frac\eps2(\ka_-^2-\ka_+^2);
+\end{equation}
+for $\La>0$ add $\frac\eps2\ka_c^2$ to $k_v$, where $\ka_c$ belongs to the cosmological horizon. The difference $k_v-k_u=-\frac\eps2\ka_+^2$ is twice the change of the mass per unit of $v$.
+
+\section{The drift}\label{sec:drift}
+\textbf{Data.} Let $\{s=s_0\}$ be a slice, $t=(v-u)/2$ in an interval of length $L$. Let $\ka_1,\ka_2,\rho_0,A>0$ be fixed and $\delta,\eta$ small. We assume on the slice
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[(D1)] $\rho_0\le R\le A$, \ $e^\sig\le\delta$, \ $|R_u|,|R_v|\le A(\delta+\eta)$, \ $-\ka_2\le\sig_u,\sig_v\le-\ka_1$;
+\item[(D2)] $|k_v|,|k_u|\le A\eta$, \ $|\sig_{uu}|,|\sig_{uv}|,|\sig_{vv}|\le A(\delta+\eta)$, \ $|\frac d{dv}k_v|,|\frac d{du}k_u|\le A\eta(\delta+\eta)$ along the slice;
+\item[(D3)] $0\le\eps\le A\eta$, \ $L\le A/\eta$.
+\end{itemize}
+So $\delta$ is the depth of the slice, $\eta$ the size of the fluxes. For the model $\eta=\eps$. Holes whose mass changes slowly are included. Let $\bar k_v(v)$ and $\ka_v(v)=-\sig_v$ be the values on the slice as functions of $v$, $\bar k_u(u)$ and $\ka_u(u)=-\sig_u$ those as functions of $u$, and $\Rs(u)$, $\Rs(v)$ the values of $R$ where the rays $u=$ const, $v=$ const meet the slice. Put $E=e^{-\ka_1(s-s_0)/2}$.
+
+\begin{theorem}\label{T1}
+Let $0<\rho<\rho_0$ and $\rho\ge4\eps$. There are $c,C>0$, depending on $\ka_1,\ka_2,\rho_0,\rho,A,Q,\La$, such that for $\delta+\eta\le c$ the solution exists in the domain of dependence of the slice as long as $R>\rho$, and there
+\begin{align}
+R_v&=-\bar k_v(v)/\ka_v(v)+O\bigl((\delta+\eta)E\bigr)+O\bigl(\eta(\delta+\eta)\bigr),\qquad\text{in the same way }R_u,\label{Ta}\\
+R(u,v)&=\Rs(u)-\int_{2s_0-u}^v\frac{\bar k_v}{\ka_v}\,dv'+O(\delta+\eta)=\Rs(v)-\int_{2s_0-v}^u\frac{\bar k_u}{\ka_u}\,du'+O(\delta+\eta),\label{Tc}
+\end{align}
+$\sig_v=-\ka_v(v)+O(\delta+\eta)$, $\sig_u=-\ka_u(u)+O(\delta+\eta)$, $e^\sig\le\delta E^2$, and $k_v=\bar k_v(v)+O(\eta(\delta+\eta))$, $k_u=\bar k_u(u)+O(\eta(\delta+\eta))$: the flux on the changed metric is that at the slice.
+\end{theorem}
+\begin{proof}
+Let $D$ be the set of points $p$ such that on the part of the past of $p$ after the slice the solution exists with $R\ge\rho$ and, with $B=2A+8A/\ka_1$ and $q:=\eta+(\delta+\eta)E$,
+\[\text{(B1)}\ -2\ka_2\le\sig_u,\sig_v\le-\half\ka_1,\qquad\text{(B2)}\ |R_u|,|R_v|\le Bq,\qquad\text{(B3)}\ |k_u|,|k_v|\le2A\eta .\]
+We show that the bounds hold in $D$ with better constants. Since \eqref{E1}, \eqref{E2} is a semilinear hyperbolic system with smooth coefficients for $R>\eps$, the theorem follows by continuity. A ray from the slice to $p$ has a length of at most $L$ in $u$ or $v$, so $\int q\le C$ and $R\le C$ by (B2). By (B1), $e^\sig\le\delta E^2$. All constants below depend on the listed data only.
+
+\emph{(B1).} $R-\eps\ge\frac34R$, and by \eqref{E2} $|\sig_{uv}|\le C(q^2+\delta E^2)$. Along a ray $\int q^2\le2\eta^2L+C(\delta+\eta)^2\le C(\delta+\eta)$, because $L\le A/\eta$, and $\int\delta E^2\le C\delta$. So $\sig_v=-\ka_v+O(\delta+\eta)$, by integration in $u$, and the same for $\sig_u$.
+
+\emph{(B3).} As $a=a(v)$, \eqref{E3} gives $\dd_uk_v=\eps(\dd_v\sig_{uv}-\sig_v\sig_{uv})$. If \eqref{E2} is differentiated in $v$, each term contains one of the factors $R_{uv}R_v$, $R_uR_{vv}$, $R_uR_v^2$, $e^\sig\sig_v$, $e^\sig R_v$ and a bounded coefficient. By \eqref{E1} $|R_{uv}|\le C(\eps q^2+\delta E^2)$, by \eqref{E3} $|R_{vv}|\le Cq$. So $|\dd_uk_v|\le C\eps(q^2+\delta E^2)$, and $|k_v-\bar k_v|\le C\eps(\delta+\eta)\le C\eta(\delta+\eta)$.
+
+\emph{(B2).} $w:=R_v$ satisfies $w_v=\sig_vw-k_v+w^2/2R$ along $u=$ const, and $|w|\le A(\delta+\eta)$ on the slice. For small $\delta+\eta$ one has $\sig_v+w/2R\le-\frac34\ka_1$. Hence $|w|\le A(\delta+\eta)e^{-\frac32\ka_1(s-s_0)}+\frac4{3\ka_1}\cdot1.1A\eta$, which is better than (B2).
+
+\emph{\eqref{Ta}.} $z:=w+\bar k_v/\ka_v$ satisfies
+\[z_v=\sig_vz+\frac{\bar k_v}{\ka_v}(-\sig_v-\ka_v)-(k_v-\bar k_v)+\frac{w^2}{2R}+\frac d{dv}\frac{\bar k_v}{\ka_v}.\]
+The second, third and last terms are $O(\eta(\delta+\eta))$ by what was shown and by (D2), and $w^2=O(\eta^2+(\delta+\eta)^2E^2)$. Integrate with $\sig_v\le-\half\ka_1$. \eqref{Tc} is \eqref{Ta}, integrated along $v$ or $u$; the errors contribute $C(\delta+\eta)+C\eta(\delta+\eta)L$.
+\end{proof}
+
+\begin{corollary}[the inner apparent horizon]\label{C2}
+In addition let $\bar k_v\le-c_0\eta$ and $R_v<0$ on the slice, and $U(R)\le-c_0$ in the region, with $c_0>0$ fixed. On each ray $u=$ const that is so long that $E\le c'\eta$ at its end there is exactly one sphere with $R_v=0$, and $R_v>0$ behind it. These spheres form a spacelike curve. Let $R_a(v)$ be the value of $R$ on it. Then
+\begin{equation}\label{driftlaw}
+R_a(v_2)-R_a(v_1)=-\int_{v_1}^{v_2}\Bigl[\frac{\bar k_v}{\ka_v}(v)-\frac{\bar k_u}{\ka_u}(2s_0-v)\Bigr]dv+O\Bigl(\delta+\eta\ln\frac1\eta\Bigr).
+\end{equation}
+If the slice is close to a static hole, $R_v=-r\,e^\sig(1+o(1))$ there, then the curve lies at $\Omega^2=|k_v|/(\ka_vr)\,(1+o(1))$.
+\end{corollary}
+\begin{proof}
+By \eqref{E3} $\dd_v(R_ve^{-\sig}R^{-1/2})=-k_ve^{-\sig}R^{-1/2}>0$, so there is at most one zero on a ray $u=$ const. At depth $E\le c'\eta$ one has $R_v>0$ by \eqref{Ta}. At a zero $R_{vv}=-k_v>0$, and \eqref{E1}, \eqref{E2} give $R_{uv}=-\half e^\sig[U+\eps(1-2Q^2/R)/(R-\eps)]>0$. So both derivatives of $R_v$ are positive on the curve, the curve is spacelike, and it meets each ray $v=$ const at most once. By \eqref{Ta} a zero has $(\delta+\eta)E\ge c\eta$, so its distance from the slice is $O(\ln\frac1\eta)$, and the second form of \eqref{Tc} gives $R_a(v)=\Rs(v)+O(\delta+\eta\ln\frac1\eta)$. The two forms of \eqref{Tc} at the point $(u,v)=(2s_0-v_1,v_2)$ give the difference $\Rs(v_2)-\Rs(v_1)$. For the last statement integrate the first equation: $R_ve^{-\sig}R^{-1/2}$ is $-1+o(1)$ on the slice, and the integral of $|k_v|e^{-\sig}R^{-1/2}$ up to the zero is $|k_v|e^{-\sig}R^{-1/2}\ka_v^{-1}(1+o(1))$.
+\end{proof}
+
+\noindent\textbf{In words.} With \eqref{unruh} the integrand in \eqref{driftlaw} is $-\frac\eps2\ka_+^2/\ka_-$: this is \eqref{introdrift}. A hole whose mass changes at the rate $m'$ has $(r_-^2)'=-2m'/\ka_-$, and $m'=-\frac\eps4\ka_+^2$. So the inner apparent horizon follows $r_-$ of the evaporating hole. (That a collapse leads to data with (D1)--(D3) and \eqref{unruh} is not proved here; Section~\ref{sec:exp} contains a numerical test.) Its area changes by a fixed fraction only after a time of the order $r_-^3/\eps$; there is no exponential. If the state is that of \eqref{unruh}, also $k_u<0$, and by \eqref{Ta} both $r_v$ and $r_u$ are positive from some depth behind the curve on, where $E\le c'\eta$. (Directly behind it only $r_v$ is positive.) This is the anti-trapped region that was seen numerically in \cite{BHS,BFK} and explained in \cite{ALS}.
+
+\section{Why no exponential?}\label{sec:exp}
+\subsection{The first-order response}
+Write the metric as $ds^2=-F\,dv^2+2H\,dv\,dr+r^2d\sig^2_{S^2}$ with $F/H^2=1-2m/r$. Then exactly
+\begin{equation}\label{mv}
+\dd_vm\big|_r=4\pi r^2\,T^r{}_v,\qquad T^r{}_v=\frac1H\,T_{vv}+\frac F{H^2}\,T_{vr} .
+\end{equation}
+The background is static, $F=f(r)$, $H=1$, with classical matter $T^\cl$ and a zero $f(r_i)=0$, $f'(r_i)=-2\ka<0$. There $T^\cl_{vv}=0$ and $8\pi T^\cl_{vr}=-(1+2\ka r_i)/r_i^2$. A quantum flux $T^q_{vv}=k/8\pi r_i^2$ is switched on at $v=0$. Let $\delta m$ be the first-order change of $m$ at $r=r_i$. The inner apparent horizon moves by $-\delta m/\ka r_i$.
+
+\begin{proposition}\label{P3}
+Let $\gamma=2\ka+1/r_i$.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item[\textup{(F)}] If the component $T^\cl_{vv}$ at $r=r_i$ does not change, then $\ \delta m'=\gamma\,\delta m+\half k$. (A change of $T^\cl_{vr}$ does not enter at first order, because $F=0$ there.)
+\item[\textup{(M)}] If $T^\cl_{AB}=-\rho\,g_{AB}$ for $A,B\in\{v,r\}$ in every metric, with some function $\rho$, then $\ \delta m'=\half k$. This holds for the electric field, also in non-linear electrodynamics, and for a cosmological constant.
+\end{itemize}
+In case \textup{(F)} the classical matter violates the null energy condition as soon as $\delta m<0$: $T^\cl(\ell,\ell)=\gamma\,\delta m/4\pi r_i^2$ for $\ell=\dd_v+\frac F{2H}\dd_r$ at $r=r_i$. For constant $k$ this is $e^{\gamma v}-1$ times the quantum flux.
+\end{proposition}
+\begin{proof}
+To first order $\delta(F/H^2)=-2\delta m/r_i$. In case (F) \eqref{mv} is $\delta m'=4\pi r_i^2\bigl(T^q_{vv}-\frac{2\delta m}{r_i}T^\cl_{vr}\bigr)$. In case (M) $T^r{}_v=\frac F{H^2}(-\rho H)+\frac1H\,\rho F=0$ for the classical part. In (F) $T^\cl(\ell,\ell)=\delta F\,T^\cl_{vr}$ to first order. With $\delta m=\frac k{2\gamma}(e^{\gamma v}-1)$ this is $T^q_{vv}(e^{\gamma v}-1)$.
+\end{proof}
+For the $s$-wave model after a collapse $k=-\frac\eps2\ka^2$. Case (F) is the calculation of \cite{BBCG1}: with $\eps=\lP^2/12\pi$ it gives their equations (33), (37), (41), and the same term leads to (64) there and to (57) in \cite{BBCG2}. Under its assumption this result is right, and the authors state the assumption. In \cite{BBCG1}, after (32), they say that the classical matter may have to be perturbed too, and that at the order they need the equations are compatible with this perturbation being zero. In \cite{BBCG2}, before (47), they say that the back-reaction ``would also affect $T^{\rm class}_{\mu\nu}$ through its dependence on the metric'' and that they set the change to zero in order to remain ``as agnostic as possible about this classical matter''. For a hole with an unknown core this is a possible assumption. For RN it is not satisfied: $1+2\ka r_-=Q^2/r_-^2$, and the term $\gamma\,\delta m$ is cancelled exactly by the change of the electric $T_{vv}$. In case (M)
+\begin{equation}\label{lin}
+r_i(v)=r_-+\frac{\eps\ka_-}{4r_-}\,v,\qquad\text{that is}\quad (r_i^2)'=\frac\eps2\,\ka_- .
+\end{equation}
+This is the linear term of (38), (42) in \cite{BBCG1}, and it agrees with \eqref{driftlaw} for $k_u=0$. Here $k_u=0$ is right for the first time after the collapse. The rays near the apparent horizon then come from the place $r\approx r_-$ on the shell, where the vacuum of the flat interior is regular, and $T_{uu}$ is zero there up to terms that vanish with $\Omega^2$. Theorem~\ref{T1} itself does not resolve this short phase, because its error $\delta$ is larger than the drift.
+
+\subsection{What does grow exponentially}
+In case (M) an outgoing ray near $r_-$ satisfies $dr/dv=-\ka_-(r-r_i(v))$ with \eqref{lin}. For $x=r-r_i$ this is $x'=-\ka_-x-\eps\ka_-/4r_-$. So the ray that leaves the trapped region at the time $v$, $x(v)=0$, has crossed the shell at $v=0$ at the distance
+\begin{equation}\label{label}
+x_0(v)=\frac\eps{4r_-}\bigl(e^{\ka_-v}-1\bigr)
+\end{equation}
+from the inner horizon. The \emph{label} of the ray grows exponentially, the radius of the horizon does not. After the time $\ka_-^{-1}\ln(r_-^2/\eps)$ each ray that crossed the shell at a fixed distance has left the trapped region; up to a factor this is the time (69) of \cite{BBCG1}. But the trapped region is still there, and its inner boundary has moved by $O(\eps\ln\frac1\eps)$ in $r^2$.
+
+From then on the apparent horizon is met by rays that stayed near the event horizon for some time. For them the state is that of \eqref{unruh}, and the drift falls to $\frac\eps2\ka_+^2/\ka_-$. The outer boundary of the trapped region moves with $(r^2)'=-\frac\eps2\ka_+$. For RN $\ka_-/\ka_+=(r_+/r_-)^2$, so the ratio of the speeds $dr/dv$ of the inner and the outer horizon goes from $(r_+/r_-)^3$ in the first phase to $r_-/r_+$ in the second. For $r_-=0.75\,r_+$, the example in \cite{BHS}, these numbers are $2.4$ and $0.75$. The words there are ``only mildly faster''. But the holes of \cite{BHS} have $r_+\le4\sqrt\eps$, and our formulas are for $\eps\ll r_-^2$.
+
+\subsection{A test}
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=0.31cm,y=0.42cm]
+\draw[->] (0,-5.3)--(38.5,-5.3) node[right]{$v$};
+\draw[->] (0,-5.3)--(0,8.2);
+\foreach \x in {0,6,12,18,24,30,36} \draw (\x,-5.3)--(\x,-5.55) node[below]{\small\x};
+\foreach \y in {-4,-2,0,2,4,6,8} \draw (0,\y)--(-0.4,\y) node[left]{\small\y};
+\draw[gray!50] (0,0)--(37,0);
+\draw[dashed,gray] (0,1.125)--(13.2,7.725);
+\draw[dashed,gray] (8,6.032)--(37,6.938);
+\draw[very thick] plot coordinates {(0.0,1.125) (1.0,1.625) (2.0,2.125) (3.0,2.624) (4.0,3.124) (5.0,3.621) (6.0,4.115) (7.0,4.597) (8.0,5.054) (9.0,5.454) (10.0,5.759) (11.0,5.957) (12.0,6.075) (13.0,6.148) (14.0,6.199) (15.0,6.240) (16.0,6.277) (17.0,6.310) (18.0,6.343) (19.0,6.375) (20.0,6.407) (21.0,6.438) (22.0,6.470) (23.0,6.501) (24.0,6.532) (25.0,6.564) (26.0,6.595) (27.0,6.626) (28.0,6.657) (29.0,6.689) (30.0,6.720) (31.0,6.751) (32.0,6.782) (33.0,6.814) (34.0,6.845) (35.0,6.876) (36.0,6.907) };
+\draw[thick,densely dotted] plot coordinates {(0.0,0.500) (1.0,0.375) (2.0,0.250) (3.0,0.125) (4.0,-0.000) (5.0,-0.125) (6.0,-0.250) (7.0,-0.375) (8.0,-0.500) (9.0,-0.625) (10.0,-0.750) (11.0,-0.875) (12.0,-1.000) (13.0,-1.125) (14.0,-1.250) (15.0,-1.375) (16.0,-1.500) (17.0,-1.625) (18.0,-1.750) (19.0,-1.875) (20.0,-2.000) (21.0,-2.125) (22.0,-2.250) (23.0,-2.375) (24.0,-2.500) (25.0,-2.625) (26.0,-2.750) (27.0,-2.875) (28.0,-3.000) (29.0,-3.125) (30.0,-3.250) (31.0,-3.375) (32.0,-3.500) (33.0,-3.625) (34.0,-3.750) (35.0,-3.875) (36.0,-4.000) };
+\node[right] at (13.4,7.75) {\small slope $\frac12\ka_-$};
+\node[below] at (30,6.45) {\small slope $\frac12\ka_+^2/\ka_-$};
+\node at (6.2,2.0) {\small inner};
+\node at (20,-3.9) {\small outer, slope $-\frac12\ka_+$};
+\node[rotate=90] at (-3.3,1.4) {\small change of $r^2$, in units of $\eps$};
+\end{tikzpicture}
+\caption{The two apparent horizons of a hole formed by a collapsing shell, from a numerical solution of \eqref{E1}--\eqref{E4} with $r_-=0.5$, $r_+=1$, $\eps=10^{-5}$ and the vacuum before the shell. Shown are $(r^2-r_\mp^2)/\eps$ on the inner horizon (thick) and the outer horizon (dotted). Dashed: the predicted slopes. The exponential law with $\gamma=4$ would leave the picture at $v\approx1$.}\label{fig}
+\end{figure}
+Figure~\ref{fig} shows a numerical solution of the full equations for the setting of \cite{BHS}, a shell that forms an RN hole and the vacuum state before it, but with $r_-=158\sqrt\eps$. Our program is of fourth order in $u$ and $v$ and has a grid that resolves the rays near the event horizon. As in \cite{BHS}, the first outgoing ray carries the classical $\Omega^2$; here it meets the shell at $r=2r_+$. The mass function contains quantum terms already at $v=0$, so the curves in the figure do not begin at zero. The quotients of the measured and the predicted slopes are $0.996$ (inner horizon, $1\le v\le6$), $1.0004$ (inner horizon, $22\le v\le36$) and $1.0000$ (outer horizon). For $r_-=0.6$ they are $0.998$, $1.0004$ and $1.0000$. The label \eqref{label}, counted from its value at $v=0$, is confirmed within one per cent as long as $x_0<0.002\,r_-$ (for larger $x_0$ the linear law for the ray is no longer accurate enough), and an anti-trapped region appears behind the inner horizon. These are numerical statements without error bounds.
+
+\section{Static holes in the model}\label{sec:static}
+For static solutions $\sig$ and $R$ are functions of $s$, a prime is $d/ds$, and with $e^\sig=\Omega^2$ in the interior \eqref{E1}--\eqref{E3} become
+\begin{gather}
+R''=-2e^\sig U(R)-\eps\sig'',\qquad\sig''=\frac1{R-\eps}\Bigl[\frac{R'^2}{2R}+2e^\sig\Bigl(1-\frac{2Q^2}R\Bigr)\Bigr],\label{S1}\\
+\frac{R'^2}{2R}+\sig'R'+G=0,\qquad G:=\frac\eps2\sig'^2-2\eps\ka_+^2+2e^\sig U(R).\label{S2}
+\end{gather}
+\eqref{S2} is a first integral of \eqref{S1}. The constant $2\eps\ka_+^2$ says that $a=b=\frac\eps2\ka_+^2$, the thermal state at the temperature of the event horizon.
+
+\begin{theorem}\label{T4}
+Let $r_-<r_+$ be the inner and the event horizon of an RN, RN--de Sitter or RN--anti-de Sitter hole, $Q\ne0$, $\ka_\pm$ its surface gravities. For small $\eps>0$ there is a solution of \eqref{S1}, \eqref{S2}, unique up to shifts of $s$, that is regular at an event horizon ($s\to-\infty$) with area radius $r_+$ and surface gravity $\ka_+$. It exists for all $s\in\mathbb R$, and as $\eps\to0$:
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item[\textup{(i)}] on every half line $s\le S$ it converges to the static hole;
+\item[\textup{(ii)}] $R'<0$ before one value $s_b$ and $R'>0$ after it, $r(s_b)\to r_-$, and $\Omega^2(s_b)=\eps\,\dfrac{\ka_-^2-\ka_+^2}{2\ka_-r_-}\,(1+o(1))$;
+\item[\textup{(iii)}] for fixed $\eps$ and $s\to\infty$: $\sig'\to-2\lambda$ and $R'\to\eps(\lambda^2-\ka_+^2)/\lambda>0$ with $\lambda=\ka_-+o(1)$. So $r\to\infty$, while $\Omega^2$ is positive and tends to zero;
+\item[\textup{(iv)}] the proper time along $t=$ const from $s_b$ to $s=\infty$ is
+\begin{equation}\label{tau}
+\tau_b=\Bigl[\eps\,\frac{\ka_-^2-\ka_+^2}{2\ka_-^3r_-}\Bigr]^{1/2}(1+o(1)),\qquad\text{for RN}\quad\tau_b=\bigl[\eps\,x(1+x)(1+x^2)\bigr]^{1/2}(1+o(1)),\ \ x=\frac{r_-}{r_+}<1;
+\end{equation}
+\item[\textup{(v)}] $R_{ab}R^{ab}\to\infty$ as $s\to\infty$, and the affine length of the light rays $u=$ const and $v=$ const is finite there.
+\end{itemize}
+\end{theorem}
+\begin{proof}
+\emph{$\ka_->\ka_+$.} Write $f=(r-r_-)(r-r_+)h(r)/r^2$ with $h>0$ on $[r_-,r_+]$. Then $2\ka_\pm=(r_+-r_-)h(r_\pm)/r_\pm^2$. For $\La=0$ $h=1$. For $\La>0$ $h=\frac\La3(r_c-r)(r+r_-+r_++r_c)$ decreases for $r\ge0$. For $\La<0$ $h=\frac{|\La|}3(r^2+(r_++r_-)r+c)$ with $c=3Q^2/(|\La|r_+r_-)$, and $r_+^2h(r_-)-r_-^2h(r_+)=\frac{|\La|}3(r_+^2-r_-^2)(r_+r_-+c)>0$.
+
+\emph{Up to a fixed depth.} Put $y=e^{2\ka_+s}$ and $\sig=\ln y+\tht(y)$. With $\dot{}=d/dy$, \eqref{S1} is
+\[(y\dot\tht)\dot{}=\frac1{R-\eps}\Bigl[\frac{y\dot R^2}{2R}+\frac{e^\tht}{2\ka_+^2}\Bigl(1-\frac{2Q^2}R\Bigr)\Bigr],\qquad(y\dot R)\dot{}=-\frac{e^\tht U}{2\ka_+^2}-\eps(y\dot\tht)\dot{}\ .\]
+For given $R(0)=r_+^2$, $\tht(0)=0$ the integral equations $\dot\tht=\frac1y\int_0^y(\dots)$, $\dot R=\frac1y\int_0^y(\dots)$ have a unique bounded solution near $y=0$ by contraction; it is smooth in $y$ and $\eps$. The left side of \eqref{S2} tends to $0$ for $y\to0$, and it is constant, so \eqref{S2} holds. For $\eps=0$ it is the static hole. This gives (i) by continuous dependence, and $R'<0$ for $s\le S$ if $\eps\le\eps(S)$.
+
+\emph{Behind.} Let $\delta=e^\sig$ at $s=S$ for the static hole. $S$ is chosen large, so $\delta$ is small, and then $\eps\le\eps(S)$. At $s=S$ one has $|\sig'+2\ka_-|\le C\delta$, $-C\delta\le R'<0$, $|R-r_-^2|\le C\delta$, where here and below $C,c>0$ do not depend on $S$ and $\eps$. Fix $\theta\in(0,\ka_-)$ with $(2\ka_--\theta)^2>4\ka_+^2+\theta$. Consider the largest interval $[S,S_*)$ on which the solution exists with $|\sig'+2\ka_-|\le\theta$ and $R\ge\half r_-^2$. There $e^\sig\le2\delta e^{-\ka_-(s-S)}$. We solve the quadratic equation \eqref{S2}. At $s=S$, and so by continuity on the whole interval, $R'$ is the small root:
+\begin{equation}\label{root}
+R'=G/|\sig'|+O(G^2/R),\qquad|G|\le C\bigl(\eps+e^\sig(1+R)\bigr),\qquad G\ge c\,\eps-Ce^\sig(1+R).
+\end{equation}
+So $R$ grows at most linearly, and after a time $s_1-S\le C\ln\frac1\eps$ one has $c\,\eps\le R'\le C\eps$. By \eqref{S1}
+\[\int_S^{S_*}|\sig''|\,ds\le C\int_S^{S_*}\Bigl(\frac{R'^2}{R^2}+e^\sig\Bigr)ds\le C\Bigl(\delta+\eps^2\ln\frac1\eps\Bigr)+C\eps\int_{s_1}^{S_*}\frac{R'}{R^2}\,ds\le C(\delta+\eps).\]
+For small $\delta$ this is less than $\theta/2$. Moreover $R\ge r_-^2-C(\delta+\eps\ln\frac1\eps)$. So $S_*=\infty$, and $\sig'$ has a limit $-2\lambda$ with $|\lambda-\ka_-|\le C(\delta+\eps)$. Since $\delta$ can be chosen as small as we like before $\eps\to0$, $\lambda\to\ka_-$. $R'\ge c\,\eps$ gives $R\to\infty$, and \eqref{root} gives the limit of $R'$ in (iii).
+
+\emph{(ii).} At a zero of $R'$ with $s\ge S$ \eqref{S2} says $G=0$, that is $2e^\sig|U|=\frac\eps2(\sig'^2-4\ka_+^2)$ with $U<0$. By \eqref{S1} $R''=2e^\sig|U|-\eps\sig''\ge c\,\eps-C\eps\delta>0$. So every zero is a strict minimum, and there is exactly one. As $R(s_b)=r_-^2+O(\delta+\eps\ln\frac1\eps)$, $U\to-2\ka_-r_-$ and $\sig'\to-2\ka_-$, the equation $G=0$ gives $\Omega^2(s_b)$.
+
+\emph{(iv).} $\tau_b=\int_{s_b}^\infty e^{\sig/2}ds=e^{\sig(s_b)/2}\ka_-^{-1}(1+o(1))$. For RN $\ka_-=(r_+-r_-)/2r_-^2$ and $\ka_+/\ka_-=x^2$. \emph{(v).} The affine length is $\int e^\sig ds<\infty$. $R_{uu}=k_u/R$, $R_{vv}=k_v/R$ and $k_u=k_v\to-\frac\eps2(\lambda^2-\ka_+^2)$, so $R_{ab}R^{ab}\ge2(g^{uv})^2R_{uu}R_{vv}=8k_u^2/(R^2e^{2\sig})\to\infty$.
+\end{proof}
+
+\noindent\textbf{What the end looks like.} For $s\to\infty$ \eqref{S1} gives $\sig''\sim1/2s^2$, so $\Omega^2\sim Cs^{-1/2}e^{-2\lambda s}$. In the coordinates $V=-e^{-\lambda v}$, $U=-e^{-\lambda u}$ the metric $-\Omega^2du\,dv$ is $-(C/\lambda^2)s^{-1/2}\,dU\,dV$. So the end is, as for the static hole, the pair of null surfaces $UV=0$. The regular inner horizon is replaced by a \emph{null singularity at the old place}, with $r=\infty$; in front of it $r$ has a minimum. So the boundary is still there, but it is singular.
+
+\noindent\textbf{How seriously to take it.} At the smallest sphere the curvature in the frame of the symmetric observer still has its classical size, only the time that is left is of the order of the Planck time for one field. $R_{ab}R^{ab}$ reaches the Planck scale when a time of the order $\lP^2/r_-$ is left, and until then $r^2$ has grown since the minimum only by about $\eps(1-x^4)\ln(r_-/\sqrt\eps)$ (for RN). $r$ has doubled only when the time that is left is smaller by a factor of about $\exp(-3r_-^2/\eps(1-x^4))$. So ``$r\to\infty$'' is a statement on the equations, far beyond the range in which they can be trusted.
+
+\noindent\textbf{Relation to the outside.} In the exterior the same equations hold with $-e^\sig$ in place of $e^\sig$. Where $e^\sig$ is small the difference disappears, and so the two kinds of static solutions end in the same way. With $\ka_+$ replaced by $0$ in \eqref{S2} (Boulware state) the asymptotic form above is $\Omega^2\sim C\,r\,e^{-2r^2/\eps}$. This is (4.18) of \cite{ABCG}, formally with the regulator $\alpha=0$, and with $\lP^2$ there equal to our $\eps$.
+
+\section{Four dimensions: the flux on a metric with logarithms}\label{sec:four}
+\subsection{Setting}
+This section continues \cite{BR} and uses its notation. \textbf{In this section only, $u$ has the opposite sign: it decreases towards the future}, $g=\Omega^2du\,dv+r^2d\sig^2_{S^2}$, $s=(v-u)/2$. A free scalar field of mass $m>0$, minimally coupled, is quantised for $\hbar=1$. $g_0$ is a static charged hole with $\La>0$ and simple horizons $r_-<r_+<r_c$, with area radius $\rb$ and $\Omega_0^2$, and with an Unruh state $\sU$ as in \cite[(U1)]{BR}, for example an RNdS hole. $\ka=\ka_-$. Let
+\[K:=\lim_{\rb\to r_-}T_{vv}[\sU;g_0] .\]
+$\cM_T$ is the region in \cite[Section~2.2]{BR}: it consists of the exterior, a piece of the interior up to a fixed depth for times $0<t_*<T$, and $\{s>s_0,\ u>u_0-1,\ v<T\}$ near the inner horizon. $N^n$ are the local Hadamard norms defined there. A spherically symmetric metric $g$ is in the class $\cG_\beta(\delta;\eps')$ on $\cM_T$, $\beta>1$, if for every $k$
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item[(H1)] in the outer part $\|g-g_0\|_{C^k(\tau\le t_*\le\tau+1)}\le C_k\,\delta(\tau)$, where $\delta$ does not increase, is integrable and $\delta(0)$ is small;
+\item[(H2$'$)] for $s\ge s_0$ $\Omega^2=\Omega_0^2(1+\vs)$, $r=\rb+\vr$, and $\vs$ and $\vr$ are sums $h_S+h_C+h_L$ with, for $i+j\le k$,
+\begin{align}
+&|\dd_u^i(e^{\ka(v-u)}\dd_v)^jh_S|\le C_k\,\delta(u),\qquad|\dd_u^i\dd_v^jh_C|\le C_k\,\delta(u)\,e^{-\beta\ka(v-u)},\label{HSC}\\
+&|\dd_u^i\dd_v^jh_L|\le C_k\,\eps' .\label{HL}
+\end{align}
+\end{itemize}
+For $\eps'=0$ this is the class of \cite{BR}: $h_S$ is smooth up to $V=-e^{-\ka v}=0$, and $h_C$ is of the size $|V|^\beta$. The part $h_L$ is new. It need not decay. It may contain $\eps'\ln|V|/\ln(1/\eps')$, and the metric need not be $C^1$ at $V=0$. The back-reaction in the model of Section~\ref{sec:drift} has this form, with $\eps'$ of the order $\eps\ln(1/\eps)$ if $|V|$ is not smaller than a power of $\eps$.
+
+\begin{theorem}\label{T5}
+For every $\eta>0$ there are $v_*,\eps_*>0$, depending only on $g_0,m,\beta,(C_k),\delta,(B_n),u_0,s_0,\eta$, with the following property. Let $0\le\eps_1,\eps'\le1$, let $g$ be in $\cG_\beta(\delta+\eps_1;\eps')$ on $\cM_T$, let $\om$ be a Hadamard state on $(\cM_T,g)$ with $N^n\le B_n$ at $t_*=\half$ for every $n$, and let
+\begin{equation}\label{cond}
+\eps_1(1+T)\le\eps_*,\qquad\eps'\,(1+T)\,e^{\ka(T-u_0)}\le\eps_* .
+\end{equation}
+Then $\bigl|T_{vv}[\om;g](x)-K\,r_-^2/r(x)^2\bigr|\le\eta$ if $u_x=u_0$ and $v_*\le v_x\le T-1$.
+\end{theorem}
+With $\eps'=C\hbar\ln^2(1/\hbar)$ and $T$ of the order $\ln(1/\hbar)$, \eqref{cond} allows $|V|\,e^{\ka u_0}=e^{-\ka(v-u_0)}\ge C'\hbar\ln^3(1/\hbar)$. For $|V|\ge\hbar\ln^4(1/\hbar)$ one may let $\eta\to0$ with $\hbar\to0$.
+
+\begin{proof}
+For $\eps'=0$ this is \cite[Theorem~1(iii)]{BR}. We go through its proof and say what changes. Lemma and proposition numbers are those of \cite{BR}. The past of $x$ in $\{s\ge s_0\}$ lies in $\{u\ge u_0,\ v\le T\}$. There $2s\le T-u_0$, so by \eqref{cond}
+\begin{equation}\label{small}
+\eps'\le\eps_*\,e^{-2\ka s}\qquad\text{on the past of }x .
+\end{equation}
+
+\emph{1. Outside.} Proposition~4.1 (every Hadamard state settles down) uses (H1) only.
+
+\emph{2. Transport to larger $s$} (Lemma~3.5). For $\phi=r\psi$ the wave equation is $\phi_{uv}=\mathcal Q\phi$, $\mathcal Q=\frac{\Omega^2}4(m^2-\Delta_{S^2}/r^2)+r_{uv}/r$. The lemma needs three facts: all coefficients of $\mathcal Q$ and their derivatives in $u,v$ are $O(e^{-2\ka s})$; $\dd_s\ln\Omega^2$ and $\dd_s\ln(\Omega^2/r^2)$ are negative and bounded away from zero; $r_v=O(e^{-2\ka s})$. $h_L$ adds $O(\eps')$ to $r_{uv}/r$, to $r_v$ and to the logarithmic derivatives, and a factor $1+O(\eps')$ to $\Omega^2$. By \eqref{small} the three facts remain true on the past of $x$, with other constants. So the lemma holds there.
+
+\emph{3. The comparison state} (Proposition~5.2). The proof compares with a state $\sC$ that is regular at the inner horizon of $g_0$, for which $T_{vv}\to0$. Step S switches on $h_S$ alone. It is unchanged, and so is its result: a state $\sC^S$ on the metric with $h_S$, with $T_{vv}[\sC^S]\to0$ and with $w_{\sC^S}-H$ and its derivatives at most $C(1+s)^q$. In Step C we replace $h_C$ by $h_C+h_L$ everywhere. So $g_{[n]}$ is the metric in which $h_S$ is present from $s_0$ on and $h_C+h_L$ from the depth $n$ on, and $\sC_{[n]}$ is the state on it that equals $\sC$ for $s<s_0$. As before $\sC_{[n]}=\sC^S$ for $s\le s_0+n-1$.
+
+\quad\emph{One layer.} $g_{[n]}$ and $g_{[n+1]}$ differ by $\tht_n(h_C+h_L)$, with a cut-off $\tht_n$ supported in $|s-s_0-n|\le1$. Put $c=e^{-\ka n}$. In the coordinates $(u,v,y)$, $y=c^{-1}\cdot$ angle, the metrics $c^{-2}g_{[n]}$ have bounded geometry near this layer, uniformly in $n$, since $h_L$ has bounded derivatives in $u,v$ and does not depend on the angles. They differ there by at most
+\[\mu_n=C\,\delta(u-1)\,e^{-2\beta\ka n}+C\,\eps'\]
+with all derivatives. At the entrance both states are $\sC^S$. Lemma~3.2 (two metrics that are close for a bounded time) bounds the difference of the two scaled states in and just after the layer by $C\mu_n$. Under the scaling $T_{ab}[c^2\tilde g]=c^{-2}(\tilde T_{ab}+\ln c^2\cdot\text{local terms})$. So in the layer $T_{vv}$ changes by at most $C(1+n)e^{2\ka n}\mu_n$.
+
+\quad\emph{Below the layer} both metrics are $g$, and the difference $d_n$ of the two-point functions is a smooth bisolution, bounded by $Ce^{2\ka n}\mu_n$ on the slice $s_0+n+\frac32$ with derivatives in $u$, $v$, $y$, for near and for far pairs. Lemma~3.5 (step 2) carries this bound to $x$ without a further loss: $|\dd_v\dd_{v'}(rr'd_n)(x,x)|\le Ce^{2\ka n}\mu_n$, and $r_v=O(e^{-2\ka s})$ permits to remove the factor $rr'$.
+
+\quad\emph{Sum.} Only the depths $n\le s_x-s_0+1$ occur. The first part of $\mu_n$ gives the sum in \cite{BR}, which converges because $\beta>1$ and is small for large $v_x$. The second part gives at most
+\[C\sum_{n\le s_x-s_0+1}(1+n)\,e^{2\ka n}\eps'\ \le\ C(1+T)\,e^{2\ka s_x}\eps'\ \le\ C(1+T)\,e^{\ka(T-u_0)}\eps'\ \le\ C\eps_* .\]
+The estimate of one layer does not use those of the others, so no constants multiply. Hence $|T_{vv}[\sC^g;g](x)|$ is as small as we like, where $\sC^g=\sC_{[0]}$.
+
+\emph{4. End of the proof} (Section~6 of \cite{BR}). $T_{vv}[\om;g]-T_{vv}[\sC^g;g]=\dd_v\dd_{v'}(D_1+D_2)$ on the diagonal, where $D_2$ is the difference of the Unruh and the comparison state, both continued from $s<s_0$ to the metric $g$, and $D_1$ is the rest. For $D_2$ one compares with $g_0$ on $s_0\le s\le s_0+d$ in the past of $x$, where the metrics differ by $o(1)+O(\eps_1+\eps')$ for $v_x\to\infty$, and uses step 2 from $s_0+d$ on. This gives $r_-^2K/rr'$ up to $C e^{-2\ka d}(1+d)^q+C_d(o(1)+\eps_1+\eps')$, and $d$ is arbitrary. For $D_1$ one uses step 1 on the slice $s_0+\frac32$, Lemma~3.2 between $s_0$ and $s_0+2$, where $h_L$ adds $O(\eps')$, and step 2 with dominated convergence. The constants depend on the listed data only.
+\end{proof}
+
+\subsection{The law of the area}
+\begin{corollary}\label{C6}
+For $\hbar\to0$ let $g_\hbar$ be in $\cG_\beta(\delta+\eps_1;\eps')$ on $\cM_{T_\hbar}$, where $\eps_1,\eps',T_\hbar$ depend on $\hbar$ and satisfy \eqref{cond} with $\eps_*=\eps_*(\hbar)\to0$, let $\om_\hbar$ be Hadamard states as in Theorem~\ref{T5}, and let the $vv$ component of the semiclassical Einstein equation hold on $u=u_0$ with a classical flux $T^\cl_{vv}$. Let $\lambda$, $d\lambda=\Omega^2dv$, be the affine parameter on this ray. If $v_1\to\infty$ and $v-v_1\to\infty$, $v\le T_\hbar-1$, then
+\begin{equation}\label{ray}
+\frac{dr}{d\lambda}(v)=\frac{dr}{d\lambda}(v_1)-4\pi\int_{v_1}^v\frac{r\,T^\cl_{vv}}{\Omega^2}\,dv'-\frac{4\pi\hbar Kr_-^2}{\ka\,r\,\Omega^2(v)}\,(1+o(1))\qquad(K\ne0).
+\end{equation}
+If $T^\cl_{vv}=0$, then with $a$ from \eqref{introa} and the affine extrapolation $r_{\rm aff}=r(v_1)+\frac{dr}{d\lambda}(v_1)(\lambda-\lambda(v_1))$
+\begin{equation}\label{area}
+r(v)^2=r_{\rm aff}(v)^2-a\,\hbar\,\ln\frac{\Omega^2(v_1)}{\Omega^2(v)}\,(1+o(1)) .
+\end{equation}
+\end{corollary}
+\begin{proof}
+$R_{vv}=-\frac{2\Omega^2}r\dd_v(r_v/\Omega^2)=8\pi(T^\cl_{vv}+\hbar T_{vv})$. Insert Theorem~\ref{T5} with $\eta\to0$. On $u=u_0$ $\dd_v\ln\Omega^2=-\ka+o(1)$ and $r$ is constant up to $o(1)$ for $v\ge v_1$. So $\int_{v_1}^v\Omega^{-2}dv'=\Omega^{-2}(v)\ka^{-1}(1+o(1))$. A second integration gives $\ka^{-2}\ln(\Omega^2(v_1)/\Omega^2(v))$.
+\end{proof}
+Up to $1+o(1)$ $\Omega^2$ is proportional to $|V|$, and so to the affine distance that is left on the ray. In \cite{BR} the metric was known to leave the class with $\eps'=0$ at $|V|\ge c\,\hbar^{1/\beta}$. Now there is a law with sign and constant for nearly all distances down to $\hbar$.
+
+\emph{Numbers.} For the size of $K$ we have only numerical values, for $m=0$; for small $m>0$ they are nearly the same. For the sample hole $(r_-,r_+,r_c)=(\frac{19}{20},1,2)\,r_+$ of \cite{QCH,BR} $r_+^4K=2.19\cdot10^{-6}$ and $\ka r_+=0.0133$, so $a=0.28$. For $|Q|=M$, $\La M^2=0.14$ the value $M^4K=-1.83\cdot10^{-5}$ of \cite[Table~1]{QCH} (compare \cite{HKZ}) gives $a=-0.0038$. For a hole of ten solar masses there are about $180$ factors $e$ between $|V|=1$ and $|V|=\lP^2/M^2$, so $r^2$ changes by $-50\,\lP^2$ in the first case and by $+0.7\,\lP^2$ in the second. $a$ grows at least like $\ka^{-2}$ towards maximal charge, because $r_-^4K$ stays above a positive number there \cite[Theorem~2]{QCH}. For some holes and some masses $m$ one has $K=0$ \cite[Theorem~2]{SI}; for these \eqref{area} says nothing.
+
+\emph{Tidal force and distortion.} For a body in radial free fall with energy of order one the proper time $\tau$ that is left is proportional to $|V|$, and $R_{\tau\tau}=a\hbar/r^2\tau^2\,(1+o(1))$. At the end of the range this is $1/\hbar$ up to logarithms. Its double time integral, which measures the relative distortion of the body in the directions of the sphere, is only $(a\hbar/r_-^2)\ln(\tau_1/\tau)$. So in this range nobody is stretched or crushed noticeably, although the tidal force becomes enormous for a very short time.
+
+\subsection{Why the statement stops at $|V|\sim\hbar$}\label{sec:range}
+This is an estimate and not a theorem. Near $V=0$ $R_{ab}R^{ab}\approx512\pi^2\hbar^2T_{uu}T_{vv}/\Omega^4$. A conformal field has the trace $T^a{}_a=R_{ab}R^{ab}/2880\pi^2+\dots$, so the $uv$ component of the equation contains a source of the order $\hbar^3/\Omega^2$, if both fluxes are different from zero. For $\Omega^2\ll\hbar$ it is larger than the terms $\hbar^2$ of second order in the back-reaction. If it is inserted again, one finds terms $\hbar^2(\hbar\ka^2/\Omega^2)^k$ for all $k$. So for $|V|\ll\hbar$ neither the shape of the metric nor the equation is under control, although the scalar $R_{ab}R^{ab}$ is still below the Planck scale down to $\hbar^2$. For $K<0$ and no classical flux, \eqref{ray} would formally give the end of the trapped region at $\Omega^2=8\pi\hbar|K|r_-/\ka$. This is a constant times $\hbar$, just outside the range of Theorem~\ref{T5}. In the second example above the symmetric observer has $0.12\,\lP$ of proper time left there. We do not claim that this happens.
+
+\section{A decaying classical flux}\label{sec:tail}
+Let the classical flux on the ray be $T^\cl_{vv}=A^2e^{-2gv}(1+o(1))$ with $A^2,g>0$ independent of $\hbar$, and $b=g/\ka$, $x=|V|$. So $T^\cl_{vv}\sim A^2x^{2b}$, against $\hbar K$ in the range of Theorem~\ref{T5}.
+\begin{proposition}\label{P7}
+Let $K\ne0$. The quantum flux is larger than the classical one exactly for $x<x_*=(\hbar|K|/A^2)^{1/2b}(1+o(1))$. If $g>\ka/2$, then $x_*/\hbar\ln^4(1/\hbar)\to\infty$ for $\hbar\to0$, so the quantum flux takes over inside the range $x\ge\hbar\ln^4(1/\hbar)$. If $g\le\ka/2$, then $x_*=O(\hbar)$ is outside it.
+\end{proposition}
+The proof is a comparison of powers. For $g\le\ka/2$ it is nothing more than this, because Theorem~\ref{T5} needs $\beta>1$ and is not available for a metric with such a tail. That solutions of the coupled classical problem with $g>\ka/2$ are in the class with $\beta=\min(2,2b)$ is expected but was not verified \cite[Section~8.4]{BR}. $g=\ka/2$ is also the threshold below which linear waves lose square integrable first derivatives at the inner horizon \cite{HV,CCDHJ}. We do not want to read too much into this, because the number depends on the yardstick. Suppose that there is also an outgoing classical flux of order one, and ask which flux is the larger one when a certain quantity reaches the Planck value $1/\hbar$:
+\begin{center}\small
+\begin{tabular}{lll}
+quantity & classical flux alone: $1/\hbar$ at $x\sim$ & quantum flux larger before iff\\\hline
+tidal force, energy of order one & $\hbar^{1/(2-2b)}$ & $g>\ka/2$\\
+$(R_{ab}R^{ab})^{1/2}$ & $\hbar^{1/(1-b)}$ & $g>\ka/3$\\
+mass function & $\hbar^{1/(1-2b)}$ & $g>\ka/4$
+\end{tabular}
+\end{center}
+Only the first line stays inside the range $x\gtrsim\hbar$ for all $b<\half$; the other two use the formulas beyond it.
+
+\emph{$\La=0$.} Here Theorem~\ref{T5} is not available, and the following is an estimate. A spherical scalar field decays like $v^{-3}$ at late times, so its flux decays like $v^{-8}$, slower than each exponential. It equals the quantum flux at $v=(A^2/\hbar|K|)^{1/8}$, for ten solar masses and $A^2=K=1$ after about three days. But then $|V|=e^{-\ka v}$ is far below $\hbar$. So for such holes with perturbations of ordinary size classical mass inflation comes first at every stage that the theory covers. \cite{BBCG2} finds, for a hole crossed by null shells and with the Polyakov stress tensor, that the quantum effect can overcome classical mass inflation.
+
+\section{Program, search, status}
+The proofs are by hand. A program tests the formulas and numbers, not the estimates: the algebra of Proposition~\ref{P3}; ten static holes with their own integration method, which confirm the constants in Theorem~\ref{T4} to better than one per cent for $\eps=10^{-3}r_-^2$ and better than $0.1$ per cent for $\eps=10^{-5}r_-^2$; and the solutions of the partial differential equations in Section~\ref{sec:exp}. It contains controls that have to fail: the opposite sign of the quantum term, no quantum term, wrong constants, and the exponential law. It is at
+\begin{center}\url{https://github.com/arhancanli/quantavane-inner-horizon-drift}\end{center}
+
+\noindent\textbf{Search for earlier work.} On 31 December 2026 we looked in INSPIRE at the papers that cite \cite{BBCG1}, \cite{BBCG2}, \cite{BHS} or \cite{ABCG}, at the list of papers of J.~Arrechea, and by author and title at the older papers on quantum effects in black hole interiors. \cite{BBCG1,BBCG2} were read in the parts on back-reaction, \cite{BHS} completely (main text), \cite{ABCG,ALS,ANL,ABBG,Ar,Ea} in part. \cite{ABC,ABIM,BP,BFK,CDLV,DL,FKT,HM,MP} were read as abstracts, \cite{FFNOS,ST,Tr} are cited after other papers or as abstracts. For the flux on a fixed hole see the references in \cite{BR}. Zenodo, HAL and MathOverflow were not searched for this paper. We make no claim of priority.
+
+\smallskip\noindent\textbf{Status.} This is a preprint. It has not been peer reviewed. AI tools were used for assistance in all parts of this work: the proofs, the program, the literature search, the internal checks and the text. The author takes responsibility for the content.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{ABC} W.~G.~Anderson, P.~R.~Brady, R.~Camporesi, Vacuum polarization and the black hole singularity, Class.\ Quantum Grav.\ 10 (1993) 497, arXiv:gr-qc/9211016.
+\bibitem{ABIM} W.~G.~Anderson, P.~R.~Brady, W.~Israel, S.~M.~Morsink, Quantum effects in black hole interiors, Phys.\ Rev.\ Lett.\ 70 (1993) 1041, arXiv:gr-qc/9210013.
+\bibitem{Ar} G.~Arad, Numerical investigation of the interior geometry of semiclassical evaporating spherical charged black holes, arXiv:2509.04385.
+\bibitem{ABBG} J.~Arrechea, C.~Barcel\'o, V.~Boyanov, L.~J.~Garay, Vacuum semiclassical gravity does not leave space for safe singularities, Universe 7 (2021) 281, arXiv:2010.09048.
+\bibitem{ABCG} J.~Arrechea, C.~Barcel\'o, R.~Carballo-Rubio, L.~J.~Garay, Reissner--Nordstr\"om geometry counterpart in semiclassical gravity, Class.\ Quantum Grav.\ 38 (2021) 115014, arXiv:2102.03544. Equation numbers are those of version 1 there.
+\bibitem{ALS} J.~Arrechea, S.~Liberati, M.~Spadafora, Semiclassical black hole--white hole transitions: an analytical treatment, arXiv:2608.03538.
+\bibitem{ANL} J.~Arrechea, G.~Neri, S.~Liberati, Inner horizon instability via the trace anomaly effective action, Phys.\ Rev.\ D 111 (2025) 084036, arXiv:2411.14964.
+\bibitem{BP} R.~Balbinot, E.~Poisson, Mass inflation: the semiclassical regime, Phys.\ Rev.\ Lett.\ 70 (1993) 13.
+\bibitem{BBCG1} C.~Barcel\'o, V.~Boyanov, R.~Carballo-Rubio, L.~J.~Garay, Black hole inner horizon evaporation in semiclassical gravity, Class.\ Quantum Grav.\ 38 (2021) 125003, arXiv:2011.07331. Equation numbers are those of version 2 there.
+\bibitem{BBCG2} C.~Barcel\'o, V.~Boyanov, R.~Carballo-Rubio, L.~J.~Garay, Classical mass inflation versus semiclassical inner horizon inflation, Phys.\ Rev.\ D 106 (2022) 124006, arXiv:2203.13539.
+\bibitem{BFK} J.~Barenboim, A.~V.~Frolov, G.~Kunstatter, No drama in two-dimensional black hole evaporation, Phys.\ Rev.\ Res.\ 6 (2024) L032055, arXiv:2405.13373.
+\bibitem{BHS} V.~Boyanov, D.~Hilditch, A.~Semi\~ao, Semiclassical evolution of a dynamically formed spherical black hole with an inner horizon, Class.\ Quantum Grav.\ 43 (2026) 025007, arXiv:2506.04845.
+\bibitem{QCH} A.~Canli, The quantum energy flux at the Cauchy horizon of a Reissner--Nordstr\"om--de Sitter black hole: sign near extremality and non-vanishing for almost all parameters, preprint, version 1.1 (2026), \url{https://github.com/arhancanli/quantavane-quantum-cauchy-horizon}.
+\bibitem{BR} A.~Canli, The quantum energy flux at the inner horizon of a charged black hole that settles down, and its back-reaction, preprint, version 1.0 (2026), \url{https://github.com/arhancanli/quantavane-inner-horizon-back-reaction}.
+\bibitem{SI} A.~Canli, The state of a massive scalar field is singular at the inner horizon of every subextremal Reissner--Nordstr\"om--de Sitter black hole, also where the mean energy flux vanishes, preprint, version 1.0 (2026), \url{https://github.com/arhancanli/quantavane-inner-horizon-singular-state}.
+\bibitem{WS} A.~Canli, Asymptotically flat static black holes with non-zero surface gravity do not solve the semiclassical Einstein equation, preprint, version 1.0 (2026), \url{https://github.com/arhancanli/quantavane-no-static-warm-black-hole}.
+\bibitem{CDLV} R.~Carballo-Rubio, F.~Di Filippo, S.~Liberati, M.~Visser, Semiclassical regularity of compact trapped regions: from dynamical horizons to inner extremality, Phys.\ Rev.\ D 114 (2026) 104008, arXiv:2607.03916.
+\bibitem{CCDHJ} V.~Cardoso, J.~L.~Costa, K.~Destounis, P.~Hintz, A.~Jansen, Quasinormal modes and strong cosmic censorship, Phys.\ Rev.\ Lett.\ 120 (2018) 031103, arXiv:1711.10502.
+\bibitem{DL} M.~Diba, D.~A.~Lowe, Near-extremal black hole evaporation in asymptotically flat spacetime, Phys.\ Rev.\ D 66 (2002) 024039, arXiv:hep-th/0202005.
+\bibitem{Ea} D.~A.~Easson, Cauchy-horizon flux coefficients in the reduced Polyakov model, arXiv:2511.05656.
+\bibitem{FFNOS} A.~Fabbri, S.~Farese, J.~Navarro-Salas, G.~J.~Olmo, H.~Sanchis-Alepuz, Semiclassical zero-temperature corrections to Schwarzschild spacetime and holography, Phys.\ Rev.\ D 73 (2006) 104023, arXiv:hep-th/0512167.
+\bibitem{FKT} A.~V.~Frolov, K.~R.~Kristj\'ansson, L.~Thorlacius, Semi-classical geometry of charged black holes, Phys.\ Rev.\ D 72 (2005) 021501, arXiv:hep-th/0504073; Global geometry of two-dimensional charged black holes, Phys.\ Rev.\ D 73 (2006) 124036, arXiv:hep-th/0604041.
+\bibitem{HK} P.~Hintz, C.~K.~M.~Klein, Universality of the quantum energy flux at the inner horizon of asymptotically de Sitter black holes, Class.\ Quantum Grav.\ 41 (2024) 075006, arXiv:2310.19655.
+\bibitem{HV} P.~Hintz, A.~Vasy, Analysis of linear waves near the Cauchy horizon of cosmological black holes, J.\ Math.\ Phys.\ 58 (2017) 081509, arXiv:1512.08004.
+\bibitem{HM} P.-M.~Ho, Y.~Matsuo, Static black holes with back reaction from vacuum energy, Class.\ Quantum Grav.\ 35 (2018) 065012, arXiv:1703.08662.
+\bibitem{HKZ} S.~Hollands, C.~Klein, J.~Zahn, Quantum stress tensor at the Cauchy horizon of the Reissner--Nordstr\"om--de Sitter spacetime, Phys.\ Rev.\ D 102 (2020) 085004, arXiv:2006.10991.
+\bibitem{HWZ} S.~Hollands, R.~M.~Wald, J.~Zahn, Quantum instability of the Cauchy horizon in Reissner--Nordstr\"om--deSitter spacetime, Class.\ Quantum Grav.\ 37 (2020) 115009, arXiv:1912.06047.
+\bibitem{MP} D.~Markovi\'c, E.~Poisson, Classical stability and quantum instability of black hole Cauchy horizons, Phys.\ Rev.\ Lett.\ 74 (1995) 1280, arXiv:gr-qc/9411002.
+\bibitem{McM} T.~McMaken, Backreaction from quantum fluxes at the Kerr inner horizon, Phys.\ Rev.\ D 110 (2024) 045019, arXiv:2405.13221.
+\bibitem{ST} A.~Strominger, S.~P.~Trivedi, Information consumption by Reissner--Nordstr\"om black holes, Phys.\ Rev.\ D 48 (1993) 5778, arXiv:hep-th/9302080.
+\bibitem{Tr} S.~P.~Trivedi, Semiclassical extremal black holes, Phys.\ Rev.\ D 47 (1993) 4233, arXiv:hep-th/9211011.
+\bibitem{ZLO} N.~Zilberman, A.~Levi, A.~Ori, Quantum fluxes at the inner horizon of a spherical charged black hole, Phys.\ Rev.\ Lett.\ 124 (2020) 171302, arXiv:1906.11303.
+\end{thebibliography}
+\end{document}
